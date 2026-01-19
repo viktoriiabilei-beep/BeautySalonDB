@@ -1,0 +1,14 @@
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\bin\Release\net8.0\BeautySalonDB.exe
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\bin\Release\net8.0\BeautySalonDB.deps.json
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\bin\Release\net8.0\BeautySalonDB.runtimeconfig.json
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\bin\Release\net8.0\BeautySalonDB.dll
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\bin\Release\net8.0\BeautySalonDB.pdb
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.AssemblyInfoInputs.cache
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.AssemblyInfo.cs
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.csproj.CoreCompileInputs.cache
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.dll
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\refint\BeautySalonDB.dll
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.pdb
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\BeautySalonDB.genruntimeconfig.cache
+C:\Users\flux\Desktop\BeautySalonDB\BeautySalonDB\obj\Release\net8.0\ref\BeautySalonDB.dll
